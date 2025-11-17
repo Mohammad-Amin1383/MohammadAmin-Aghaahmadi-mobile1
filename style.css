@@ -1,0 +1,97 @@
+/* Global */
+body {
+    margin: 0;
+    font-family: "IRANSans", sans-serif;
+    background: #006d63; /* سبز کله‌قازی */
+    color: #ffffff;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    background: #fff;
+    color: #006d63;
+    padding: 10px 18px;
+    border-radius: 12px;
+}
+
+.menu-icon {
+    font-size: 28px;
+}
+
+/* Hero Section */
+.hero {
+    padding: 40px;
+    text-align: right;
+}
+
+.hero h1 {
+    font-size: 36px;
+    line-height: 1.5;
+}
+
+.name {
+    color: #ffe14d;
+    font-weight: bold;
+}
+
+.desc {
+    margin-top: 15px;
+    font-size: 18px;
+    opacity: 0.9;
+    line-height: 1.8;
+}
+
+.btn {
+    margin-top: 25px;
+    display: inline-block;
+    background: #ffe14d;
+    color: #006d63;
+    padding: 12px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+}
+
+/* Gallery Section */
+.gallery {
+    padding: 40px;
+    background: #ffffff10;
+    margin-top: 40px;
+    backdrop-filter: blur(10px);
+}
+
+.gallery h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.img-box {
+    margin-bottom: 20px;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    display: block;
+    transition: 0.3s;
+}
+
+.img-box img:hover {
+    transform: scale(1.05);
+}
